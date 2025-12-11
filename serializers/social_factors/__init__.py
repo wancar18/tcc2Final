@@ -1,0 +1,4 @@
+from .genders_serializer import GendersSerializer
+from .races_serializer import RacesSerializer
+from .education_levels_serializer import EducationLevelsSerializer
+from .marital_status_serializer import MaritalStatusSerializer

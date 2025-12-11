@@ -1,0 +1,1 @@
+from .partners_banks_accounts_form import PartnersBanksAccountsForm

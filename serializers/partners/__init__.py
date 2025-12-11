@@ -1,0 +1,5 @@
+from .admissions.admissions_status_serializer import AdmissionsStatusSerializer
+from .partners_serializer import PartnersSerializer, PartnersSerializerUpdate
+from .partners_status_serializer import PartnersStatusSerializer
+from .partners_types_serializer import PartnersTypesSerializer
+from .banks_accounts.partners_banks_accounts_serializer import PartnersBanksAccountsSerializer

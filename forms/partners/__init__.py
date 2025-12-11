@@ -1,0 +1,5 @@
+from .partners_form import PartnersForm, PartnersChangeForm
+from .admissions import PartnersAdmissionsForm, AdmissionsStatusForm
+from .demissions import PartnersDemissionsForm, DemissionsStatusForm, DemissionsTypesForm
+from .service_contracts import PartnersServiceContractsForm, ServiceContractsStatusForm
+from .banks_accounts import PartnersBanksAccountsForm

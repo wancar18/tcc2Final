@@ -1,0 +1,2 @@
+from .cities_serializer import CitiesSerializer
+from .nationalities_serializer import NationalitiesSerializer

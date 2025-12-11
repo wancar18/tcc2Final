@@ -1,0 +1,4 @@
+from api.forms.suppliers.suppliers_form import SuppliersForm, SuppliersChangeForm
+from api.forms.suppliers.suppliers_contracts.suppliers_contracts_form import SuppliersContractsForm
+from api.forms.suppliers.suppliers_categories_form import SuppliersCategoriesForm
+from api.forms.suppliers.suppliers_types_form import SuppliersTypesForm
